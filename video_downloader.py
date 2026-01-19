@@ -6,7 +6,7 @@ def download_video(url):
         print(f"\nSearching for video details: {url}...")
 
         ydl_opts = {
-            'format': 'best',
+            'format': 'bestvideo+bestaudio',
             'merge_output_format': 'mp4',
             'outtmpl': 'Movies/%(title)s.%(ext)s',
             'quiet': False,
